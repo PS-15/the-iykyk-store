@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import heroImage from './assets/brand/hero-campaign-v1.webp'
 import signalKurta from './assets/products/signal-kurta-01.webp'
 import axisOvershirt from './assets/products/axis-overshirt.webp'
